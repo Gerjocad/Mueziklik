@@ -42,7 +42,8 @@ for (const raw of src.split('\n')) {
   if (m) { cur = { id: m[1], name: m[2], songs: [] }; themes.push(cur); continue; }
   const [year, artist, title, q, mt] = line.split('|').map(s => s.trim());
   const song = { year: +year, artist, title, q, m: mt };
-  const kept = only && cur.id !== only && old[cur.id + '|' + year + '|' + artist + '|' + title];
+  const prev = old[cur.id + '|' + year + '|' + artist + '|' + title];
+  const kept = only && (cur.id !== only || (prev && prev[1])) && old[cur.id + '|' + year + '|' + artist + '|' + title];
   if (kept) { cur.songs.push(kept); continue; }
   let best = null;
   for (const qq of M.queries(song)) {

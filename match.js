@@ -29,7 +29,7 @@
     for (var i = 0; i < parts.length; i++) {
       if (BAD.test(parts[i]) && !OKVER.test(parts[i])) return -1;
     }
-    if (/\blive\b/i.test(String(c.album || ''))) return -1; // Live-Album: fast immer eine Live-Aufnahme
+    if (/\blive\b|konser|konzert|concert|canlı/i.test(String(c.album || ''))) return -1; // Live-Album: fast immer eine Live-Aufnahme
     if (BAD.test(String(c.album || '')) && !/soundtrack|motion picture|original/i.test(c.album)) s -= 30;
     var wa = words(want.artist), ca = norm(c.artist);
     var caPad = ' ' + ca + ' ';

@@ -557,84 +557,256 @@
 2025 | Shakira | Zoo
 
 [tuerkisch] Türkische Musik
+1962 | Erol Büyükburç | Little Lucy
+1964 | Tülay German | Burçak Tarlası
+1965 | Ajda Pekkan | Her Yerde Kar Var
+1967 | Barış Manço | Kol Düğmeleri
+1968 | Cem Karaca | Resimdeki Gözyaşları
+1968 | Moğollar | Ilgaz
 1970 | Barış Manço | Dağlar Dağlar
+1971 | Orhan Gencebay | Bir Teselli Ver
+1973 | Ajda Pekkan | Palavra Palavra
+1973 | Ayten Alpman | Bir Başkadır Benim Memleketim
+1973 | Erkin Koray | Cemalim
+1973 | Barış Manço | Lambaya Püf De
+1973 | Nilüfer | Göreceksin Kendini
 1974 | Erkin Koray | Şaşkın
+1974 | Cem Karaca | Namus Belası
+1974 | Erkin Koray | Sevince
+1974 | Erkin Koray | Arap Saçı
 1975 | Orhan Gencebay | Batsın Bu Dünya
 1975 | Cem Karaca | Tamirci Çırağı
+1975 | Tanju Okan | Kadınım
+1975 | Zülfü Livaneli | Leylim Ley
+1976 | Sezen Aksu | Olmaz Olsun
+1976 | Orhan Gencebay | Hatasız Kul Olmaz
+1976 | Erol Evgin | Sevdan Olmasa
+1977 | Sezen Aksu | Allahaısmarladık
+1977 | Barış Manço | Sarı Çizmeli Mehmet Ağa
+1977 | Barış Manço | Gesi Bağları
+1977 | Erkin Koray | Estarabim
+1977 | Cem Karaca | Bu Son Olsun
 1978 | Sezen Aksu | Kaybolan Yıllar
+1978 | Erol Evgin | İşte Öyle Bir Şey
+1979 | Barış Manço | Hal Hal
 1980 | Ajda Pekkan | Pet'r Oil
 1981 | Barış Manço | Arkadaşım Eşek
 1981 | Barış Manço | Gülpembe
+1981 | Sezen Aksu | Ağlamak Güzeldir
 1982 | Sezen Aksu | Firuze
 1983 | Barış Manço | Halil İbrahim Sofrası
+1983 | Ajda Pekkan | Uykusuz Her Gece
 1984 | Sezen Aksu | Sen Ağlama
+1984 | MFÖ | Ele Güne Karşı
+1984 | Sezen Aksu | Tükeneceğiz
 1985 | İbrahim Tatlıses | Mavi Mavi
+1985 | MFÖ | Peki Peki Anladık
+1985 | MFÖ | Diday Diday Day
 1986 | Sezen Aksu | Git
 1986 | Barış Manço | Domates Biber Patlıcan
+1986 | Bergen | Acıların Kadını
+1986 | Barış Manço | Alla Beni Pulla Beni
+1986 | Zerrin Özer | Basit Numaralar
+1986 | Sezen Aksu | Ünzile
+1988 | Barış Manço | Ahmet Bey'in Ceketi
+1988 | Nilüfer | Esmer Günler
+1990 | Ajda Pekkan | Yaz Yaz Yaz
 1991 | Sezen Aksu | Hadi Bakalım
 1991 | Yonca Evcimik | Abone
+1991 | Kayahan | Yemin Ettim
+1991 | Sezen Aksu | Gülümse
+1991 | Sezen Aksu | Vazgeçtim
+1991 | Ajda Pekkan | Eline Gözüne Dizine Dursun
 1992 | Tarkan | Kıl Oldum
+1992 | Tarkan | Yine Sensiz
+1992 | Kayahan | Odalarda Işıksızım
 1993 | Kenan Doğulu | Yaparım Bilirsin
 1993 | Levent Yüksel | Med Cezir
+1993 | Haluk Levent | Yollarda Bulurum Seni
 1994 | Tarkan | Hepsi Senin Mi?
 1994 | Mustafa Sandal | Suç Bende
 1994 | Burak Kut | Benimle Oynama
 1994 | İbrahim Tatlıses | Haydi Söyle
+1994 | Yonca Evcimik | Bandıra Bandıra
+1994 | Ahmet Kaya | Kum Gibi
+1994 | Sertab Erener | Lal
 1995 | Mirkelam | Her Gece
+1995 | Candan Erçetin | Hazırım
+1995 | Ebru Gündeş | Fırtınalar
 1996 | Mustafa Sandal | Araba
 1996 | Şebnem Ferah | Sil Baştan
+1996 | Levent Yüksel | Zalim
+1996 | Şebnem Ferah | Vazgeçtim Dünyadan
+1996 | Teoman | Papatya
+1996 | Mustafa Sandal | Jest Oldu
+1996 | Gülşen | Be Adam
 1997 | Tarkan | Şımarık
+1997 | Tarkan | Ölürüm Sana
+1997 | Tarkan | Salına Salına Sinsice
 1998 | Mustafa Sandal | Aya Benzer
 1999 | Sertab Erener | Vur Yüreğim
 1999 | Duman | Köprüaltı
 2000 | Teoman | Paramparça
+2000 | Hande Yener | Sen Yoluna Ben Yoluma
 2001 | Tarkan | Kuzu Kuzu
 2001 | Teoman | Gönülçelen
+2001 | Tarkan | Hüp
+2001 | Tarkan | Verme
+2001 | Teoman | İstanbul'da Sonbahar
+2001 | Göksel | Depresyondayım
+2001 | Şebnem Ferah | Sigara
 2002 | Duman | Her Şeyi Yak
 2002 | Sezen Aksu | Şanıma İnanma
+2002 | Duman | Haberin Yok Ölüyorum
+2002 | Duman | Bal
 2003 | Sertab Erener | Everyway That I Can
 2003 | Tarkan | Dudu
+2003 | Tarkan | Gülümse Kaderine
+2003 | Mustafa Sandal | Gel Aşkım
 2004 | Athena | For Real
 2004 | Gülşen | Of Of
 2004 | Mor ve Ötesi | Bir Derdim Var
 2004 | Hande Yener | Acele Etme
+2004 | maNga | Bir Kadın Çizeceksin
+2004 | Ceza | Neyim Var Ki
+2004 | Yalın | Zalim
+2004 | İbrahim Tatlıses | Aramam
+2004 | Mor ve Ötesi | Cambaz
+2004 | Hande Yener | Kırmızı
 2005 | Mustafa Sandal | İsyankar
+2005 | Şebnem Ferah | Can Kırıkları
 2006 | Kenan Doğulu | Çakkıdı
 2006 | Murat Boz | Aşkı Bulamam Ben
 2006 | Serdar Ortaç | Dansöz
 2006 | Demet Akalın | Afedersin
 2006 | Müslüm Gürses | Nilüfer
+2006 | Ajda Pekkan | Cool Kadın
+2006 | Haluk Levent | Elfida
+2006 | Gülşen | Yurtta Aşk Cihanda Aşk
+2006 | Gülşen | Ne Kavgam Bitti Ne Sevdam
 2007 | Kenan Doğulu | Shake It Up Şekerim
 2007 | Hande Yener | Romeo
 2007 | Sıla | ...Dan Sonra
 2007 | Tarkan | Vay Anam Vay
+2007 | Tarkan | Dedikodu
 2008 | Mor ve Ötesi | Deli
 2008 | Murat Boz | Para Yok
+2008 | Demet Akalın | Mucize
+2008 | Ajda Pekkan | Yakar Geçerim
 2009 | Hadise | Düm Tek Tek
 2009 | Sıla | Sevişmeden Uyumayalım
+2009 | Murat Boz | Uçurum
+2009 | Duman | Senden Daha Güzel
+2009 | maNga | Dünyanın Sonuna Doğmuşum
 2010 | Manga | We Could Be the Same
 2010 | Tarkan | Öp
 2010 | Tarkan | Sevdanın Son Vuruşu
+2010 | Tarkan | Kayıp
+2010 | Tarkan | Adımı Kalbine Yaz
+2010 | Serdar Ortaç | Kara Kedi
+2010 | Serdar Ortaç | Poşet
+2010 | Emre Aydın | Afili Yalnızlık
 2011 | Model | Değmesin Ellerimiz
+2011 | Murat Boz | Özledim
+2011 | Hadise | Aşk Kaç Beden Giyer
+2011 | Murat Dalkılıç | Bir Güzellik Yap
 2012 | Can Bonomo | Love Me Back
+2012 | Sıla | Boş Yere
+2012 | Demet Akalın | Hayalet
 2013 | Gülşen | Yatcaz Kalkcaz Ordayım
 2013 | Model | Sarı Kurdeleler
 2014 | İrem Derici | Kalbimin Tek Sahibine
+2014 | Edis | Benim Ol
+2014 | Hande Yener | Naber
+2014 | Hadise | Prenses
 2015 | Gülşen | Bangır Bangır
 2015 | Simge | Miş Miş
 2015 | Mabel Matiz | Gel
+2015 | Buray | Sen Sevda Mısın
+2015 | Buray | İstersen
+2015 | Demet Akalın | Pırlanta
+2015 | Hande Yener | İki Deli
+2015 | Mabel Matiz | Ahu
+2015 | Demet Akalın | Ders Olsun
 2016 | Murat Boz | Janti
 2016 | Emrah Karaduman | Cevapsız Çınlama
+2016 | Hande Yener | Bodrum
+2016 | Kalben | Sadece
+2016 | Simge | Yankı
+2016 | İlyas Yalçıntaş | İçimdeki Duman
+2016 | Hande Yener | Mor
+2016 | Ece Seçkin | Adeyyo
+2016 | Sıla | Afitap
+2016 | Serdar Ortaç | Gıybet
 2017 | Tarkan | Yolla
 2017 | Aleyna Tilki | Sen Olsan Bari
 2017 | Simge | Üzülmedin mi?
 2017 | Ezhel | Geceler
+2017 | Hadise | Sıfır Tolerans
+2017 | Tarkan | Beni Çok Sev
+2017 | Ezhel | Felaket
+2017 | Edis | Çok Çok
+2017 | Simge | Prens & Prenses
 2018 | Mabel Matiz | Öyle Kolaysa
+2018 | Simge | Aşkın Olayım
+2018 | Aleyna Tilki | Yalnız Çiçek
+2018 | Ezhel | Pofuduk
+2018 | Edis | Arıyorum
+2018 | Edis | Roman
+2018 | Yüzyüzeyken Konuşuruz | Dinle Beni Bi'
+2018 | Feride Hilal Akın | Gizli Aşk
+2019 | Feride Hilal Akın | Yok Yok
+2019 | Aleyna Tilki | Nasılsın Aşkta?
+2019 | Bilal Sonses | İçimden Gelmiyor
+2019 | Merve Özbey | Tebrikler
+2019 | Ersay Üner | Nokta
 2020 | Edis | Martılar
+2020 | Murda | AYA
+2020 | Yalın | Halbuki
+2020 | Zeynep Bastık | Her Mevsim Yazım
+2020 | Buray | Deli Kız
+2020 | Uzi | Makina
+2020 | Reynmen | Leila
+2020 | Gökhan Türkmen | Aşk
 2021 | Sefo | Bilmem Mi?
+2021 | Ezhel | Bul Beni
+2021 | Bora Duran | Döndüm
+2021 | Yüzyüzeyken Konuşuruz | Sen Varsın Diye
+2021 | Buray | Alaz Alaz
+2021 | Tuğçe Kandemir | Seni Öptüğüm Sokak
+2021 | Oğuzhan Koç | Hepsi Geçiyor
+2021 | Hadise | Hay Hay
 2022 | Tarkan | Geççek
 2022 | Mabel Matiz | Karakol
+2022 | Mert Demir | Antidepresan
+2022 | KÖFN | Bi Tek Ben Anlarım
+2022 | Ezhel | Nerdesin
+2022 | Semicenk | Unutmak Öyle Kolay Mı Sandın
+2022 | Zeynep Bastık | Ara
+2022 | Mustafa Ceceli | Salıncak
+2022 | Tarkan | Yap Bi Güzellik
 2023 | Semicenk | Pişman Değilim
+2023 | Semicenk | Yana Yana
+2023 | Semicenk | Canın Sağ Olsun
+2023 | İrem Derici | Papatya
+2023 | Cem Adrian | Viran
+2023 | BLOK3 | Affetmem
+2023 | Ezhel | Margiela
+2024 | BLOK3 | Sevmeyi Denemedin
+2024 | Zeynep Bastık | Lan
+2024 | Reynmen | Renklensin
+2024 | Simge | Önümüz Yaz
+2024 | Mert Demir | Ölüyorum Anla
+2024 | Mabel Matiz | Kömür
+2024 | Semicenk | Küle Dönmüşsün
+2024 | Emre Fel | Sana El Pençe Durmam
+2025 | BLOK3 | Git
+2025 | Semicenk | Çıkmaz Bir Sokakta
+2025 | Sefo | Yerinde Dur
+2025 | Norm Ender | Bir Çift Göz
+2025 | Demet Akalın | Beni Unutma
+2025 | Semicenk | Sabrettim
+2025 | Çağla | Seni Düşündüm
 
 [deutschrap] Deutschrap
 1992 | Die Fantastischen Vier | Die da!?!

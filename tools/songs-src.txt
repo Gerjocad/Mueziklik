@@ -558,15 +558,38 @@
 
 [tuerkisch] Türkische Musik
 1962 | Erol Büyükburç | Little Lucy
+1963 | Zeki Müren | Kara Kedi
 1964 | Tülay German | Burçak Tarlası
+1964 | Zeki Müren | Söğüt Dalı
 1965 | Ajda Pekkan | Her Yerde Kar Var
+1966 | Barış Manço | Aman Avcı Vurma Beni
+1966 | Ajda Pekkan | İlkokulda Tanışmıştık
+1966 | Fikret Kızılok | Kız Ayşe
 1967 | Barış Manço | Kol Düğmeleri
+1967 | Ajda Pekkan | Boşvermişim Dünyaya
+1967 | Erkin Koray | Anma Arkadaş
+1967 | Kamuran Akkor | Aşk Eski Bir Yalan
 1968 | Cem Karaca | Resimdeki Gözyaşları
 1968 | Moğollar | Ilgaz
+1968 | Barış Manço | Kızılcıklar
+1968 | Emel Sayın | Niçin Baktın Bana Öyle
+1969 | Cem Karaca | Bu Son Olsun
+1969 | Hümeyra | Kördüğüm
+1969 | Erkin Koray | Seni Her Gördüğümde
+1969 | Ajda Pekkan | Yaşamak Ne Güzel Şey
 1970 | Barış Manço | Dağlar Dağlar
+1970 | Ayten Alpman | Bir Başkadır Benim Memleketim
+1970 | Cem Karaca | Adsız
+1970 | Alpay | Fabrika Kızı
 1971 | Orhan Gencebay | Bir Teselli Ver
+1971 | Barış Manço | Kağızman
+1971 | Orhan Gencebay | Hor Görme Garibi
+1971 | Erkin Koray | Senden Ayrı
+1972 | Özdemir Erdoğan | Gurbet
+1972 | Orhan Gencebay | Kaderimin Oyunu
+1972 | Tanju Okan | Öyle Sarhoş Olsam ki
+1972 | Erkin Koray | Goca Dünya
 1973 | Ajda Pekkan | Palavra Palavra
-1973 | Ayten Alpman | Bir Başkadır Benim Memleketim
 1973 | Erkin Koray | Cemalim
 1973 | Barış Manço | Lambaya Püf De
 1973 | Nilüfer | Göreceksin Kendini
@@ -585,15 +608,23 @@
 1977 | Barış Manço | Sarı Çizmeli Mehmet Ağa
 1977 | Barış Manço | Gesi Bağları
 1977 | Erkin Koray | Estarabim
-1977 | Cem Karaca | Bu Son Olsun
 1978 | Sezen Aksu | Kaybolan Yıllar
 1978 | Erol Evgin | İşte Öyle Bir Şey
 1979 | Barış Manço | Hal Hal
+1979 | Ajda Pekkan | Bambaşka Biri
+1979 | Ajda Pekkan | Haykıracak Nefesim Kalmasa Bile
 1980 | Ajda Pekkan | Pet'r Oil
+1980 | Bülent Ersoy | Beddua
 1981 | Barış Manço | Arkadaşım Eşek
 1981 | Barış Manço | Gülpembe
 1981 | Sezen Aksu | Ağlamak Güzeldir
+1981 | Barış Manço | Alla Beni Pulla Beni
+1981 | Barış Manço | Dönence
+1981 | Müslüm Gürses | Mutlu Ol Yeter
+1981 | Ümit Besen | Islak Mendil
 1982 | Sezen Aksu | Firuze
+1982 | Ümit Besen | Nikah Masası
+1982 | Ferdi Tayfur | Sevda Yelleri
 1983 | Barış Manço | Halil İbrahim Sofrası
 1983 | Ajda Pekkan | Uykusuz Her Gece
 1984 | Sezen Aksu | Sen Ağlama
@@ -605,12 +636,20 @@
 1986 | Sezen Aksu | Git
 1986 | Barış Manço | Domates Biber Patlıcan
 1986 | Bergen | Acıların Kadını
-1986 | Barış Manço | Alla Beni Pulla Beni
 1986 | Zerrin Özer | Basit Numaralar
 1986 | Sezen Aksu | Ünzile
+1987 | Ahmet Kaya | Hani Benim Gençliğim
+1987 | Cem Karaca | Ceviz Ağacı
+1987 | Bergen | Sen Affetsen
 1988 | Barış Manço | Ahmet Bey'in Ceketi
 1988 | Nilüfer | Esmer Günler
+1988 | Sezen Aksu | Bir Çocuk Sevdim
+1988 | Ahmet Kaya | Başkaldırıyorum
+1989 | Sezen Aksu | Gidiyorum
+1989 | Sezen Aksu | Son Bakış
 1990 | Ajda Pekkan | Yaz Yaz Yaz
+1990 | Ahmet Kaya | Kendine İyi Bak
+1990 | Ahmet Kaya | Şiire Gazele
 1991 | Sezen Aksu | Hadi Bakalım
 1991 | Yonca Evcimik | Abone
 1991 | Kayahan | Yemin Ettim
@@ -644,6 +683,7 @@
 1997 | Tarkan | Ölürüm Sana
 1997 | Tarkan | Salına Salına Sinsice
 1998 | Mustafa Sandal | Aya Benzer
+1998 | Sezen Aksu | Tutuklu
 1999 | Sertab Erener | Vur Yüreğim
 1999 | Duman | Köprüaltı
 2000 | Teoman | Paramparça

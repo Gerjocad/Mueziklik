@@ -1,7 +1,8 @@
 // Liest tools/songs-src.txt, sucht sichere Deezer-Treffer vor und schreibt ../songs.js.
 // Titel ohne sicheren Treffer bekommen die ID 0. Die App sucht sie dann beim Spielen selbst,
 // weil Deezer je nach Land andere Aufnahmen anbietet.
-// Aufruf: node tools/resolve-songs.mjs
+// Aufruf: node tools/resolve-songs.mjs            (alle Themen neu suchen)
+//        node tools/resolve-songs.mjs tuerkisch  (nur dieses Thema neu suchen, alle anderen aus songs.js übernehmen)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,6 +12,12 @@ const M = globalThis.MZK_MATCH;
 const src = fs.readFileSync(path.join(dir, 'songs-src.txt'), 'utf8');
 const cachePath = path.join(dir, 'deezer-cache.json');
 const cache = fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
+const only = process.argv[2] || '';
+const old = {};
+if (only) {
+  const w = {}; new Function('window', fs.readFileSync(path.join(dir, '..', 'songs.js'), 'utf8'))(w);
+  for (const t of w.MZK_THEMES) for (const e of t.songs) old[t.id + '|' + e[0] + '|' + e[3] + '|' + e[2]] = e;
+}
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function search(q) {
@@ -35,6 +42,8 @@ for (const raw of src.split('\n')) {
   if (m) { cur = { id: m[1], name: m[2], songs: [] }; themes.push(cur); continue; }
   const [year, artist, title, q, mt] = line.split('|').map(s => s.trim());
   const song = { year: +year, artist, title, q, m: mt };
+  const kept = only && cur.id !== only && old[cur.id + '|' + year + '|' + artist + '|' + title];
+  if (kept) { cur.songs.push(kept); continue; }
   let best = null;
   for (const qq of M.queries(song)) {
     for (const c of await search(qq)) { const s = M.score(c, song, !!q); if (s > (best?.s ?? 0)) best = { ...c, s }; }
